@@ -1,4 +1,4 @@
-# Bazzite GNOME Nvidia Open
+# Bazzite GNOME NVIDIA Open
 
 Bazzite image with customizations for development and retro gaming.
 
